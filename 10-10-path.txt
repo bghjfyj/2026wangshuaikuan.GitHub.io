@@ -1,0 +1,16 @@
+    1  https://gitee.com/wang-shuai-kuang2602/2026-front.git
+    2  https://gitee.com/wang-shuai-kuang2602/2026-front.git
+    3  git clone https://gitee.com/wang-shuai-kuang2602/2026-front.git
+    4  pwd
+    5  mkdir -p a/b/c
+    6  cd a
+    7  cd b
+    8  cd c
+    9  cd ..
+   10  cd ..
+   11  cd ..
+   12  ls -al
+   13  cd /e/Code/2026-front/a/b/c
+   14  cd /e/Code/2026-front
+   15  ls -al
+   16  history > 10-10-path.txt
