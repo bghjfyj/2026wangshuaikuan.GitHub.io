@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Structure</title>
+
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul style="display: flex;">
+                <li style="margin-left: 30px;">首页</li>
+                <li style="margin-left: 30px;">产品</li>
+                <li style="margin-left: 30px;">快递</li>
+                <li style="margin-left: 30px;">订单</li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <h1 style="text-align: center;">这是题目</h1>
+            <div>
+                <p style="text-indent: 2em;">
+                    一、每天0时至24时，在全市范围所有道路禁止机动车鸣喇叭，依照《中华人民共和国道路交通安全法实施条例》有关规定，机动车驶近急弯、坡道顶端等影响安全视距的路段以及超车或者遇有紧急情况时鸣喇叭示意的情形除外。
+                </p>
+                <p style="text-indent: 2em;">
+                    二、警车、消防车、救护车、工程救险车和执行抢险救灾任务车辆，以及经部队车辆管理部门核准安装警报器并悬挂部队号牌的车辆，在执行紧急任务遇有交通受阻时可以使用符合规定的喇叭和警报器。
+                </p>
+                <p style="text-indent: 2em;">
+                    三、驾驶机动车在禁止鸣喇叭区域、路段鸣喇叭的，公安机关交通管理部门依照相关法律法规予以处罚。
+                </p>
+            </div>
+        </article>
+    </main>
+    <hr>
+    <footer style="display: flex; padding-left: 200px;">
+        <img src="https://foruda.gitee.com/avatar/1717122680280707818/1278041_loveagri_1717122680.png" alt=""
+            style="width: 50px; border-radius: 50%;">
+        <p style="margin-left: 30px;">欢迎加盟</p>
+        <p style="margin-left: 30px;">尽情期待</p>
+        <p style="margin-left: 30px;">welcome</p>
+    </footer>
+
+    <!-- <hr> -->
+
+    <!-- <div>
+        <h1>这是1级标题</h1>
+        <h2>这是2级标题</h2>
+        <h3>这是3级标题</h3>
+        <h4>这是4级标题</h4>
+        <h5>这是5级标题</h5>
+        <h6>这是6级标题</h6>
+
+    </div> -->
+
+    <!-- <hr> -->
+
+
+
+
+</body>
+
+</html>
