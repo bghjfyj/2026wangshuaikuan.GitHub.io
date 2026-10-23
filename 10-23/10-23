@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <p style="padding: 10px; border: 5px dashed purple;">
+        据西藏那曲市应急管理局消息，截至10月23日2时25分，经初步排查统计，西藏那曲市巴青县7.0级地震已造成16人遇难
+    </p >
+    <hr>
+    <pre>
+        据西藏那曲市应急管理局消息，截至10月23日2时25分，经初步排查统计，西藏那曲市巴青县7.0级地震已造成16人遇难
+    </pre>
+    <hr>
+    <p>
+        据西藏那曲市应急管理局消息<br>截至10月23日2时25分，经初步排查统计，西藏那曲市巴青县7.0级地震已造成16人遇难
+    </p >
+ </body>
+ </html>
