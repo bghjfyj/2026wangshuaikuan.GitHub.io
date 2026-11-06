@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table</title>
+</head>
+<body>
+    <h3>学生信息</h3>
+    <table border="1">
+    
+        <thead>
+            <tr>
+                <td>x学号</td>
+                <td>姓名</td>
+                <td>成绩</td>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td colspan="2" rowspan="2">嘻嘻</td>
+                
+            </tr>
+            <tr>
+                <td>2</td>
+                
+                
+            </tr>
+            <tr>
+                <td>3</td>
+                <td rowspan="2">呵呵</td>
+                <td>69</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                
+                <td>75</td>
+            </tr>
+            <tr>
+                <td colspan="3">5--哦哦--80</td>
+                
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

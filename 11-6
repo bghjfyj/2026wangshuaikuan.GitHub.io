@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css</title>
+    <link rel="stylesheet" href="./out.css">
+    <style>
+        *{
+            color: blue;
+        }
+        h1,h2{
+            color: darksalmon;
+        }
+        h1,h3{
+            background-color: yellow;
+        }
+        .zoo{
+            color: cornflowerblue;
+        }
+        p.plant{
+            color: deeppink;
+        }
+    </style>
+    
+</head>
+<body>
+    <div>2</div>
+    <h1>这是标题</h1>
+    <h2>这是标题</h2>
+    <h3>这是标题</h3>
+    <h2 style="color: aqua;font-size: 30px;text-align: center;">这是标题</h2>
+    <hr>
+    <p class="zoo">猫狗</p >
+    <p class="zoo">骆驼</p >
+    <p class="zoo">鱼</p >
+
+    <div class="plant">果树</div>
+    <p class="plant">草</p >
+    <p class="plant">花</p >
+    <p class="plant">蔬菜</p >
+    
+
+</body>
+</html>
