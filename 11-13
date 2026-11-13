@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>选择器练习</title>
+    <style>
+        /* 标签选择器 */
+        p {
+            font-size: 16px;
+        }
+        /* class 类选择器（重点） */
+        .red {
+            color: red;
+        }
+        .big {
+            font-size: 24px;
+        }
+        /* id选择器 */
+        #box {
+            border: 1px solid #000;
+            padding: 10px;
+        }
+        /* 后代选择器 */
+        .wrap span {
+            background-color: gold;
+        }
+        /* 子元素选择器 */
+        .list > li {
+            margin: 4px 0;
+        }
+        /* 并集选择器 */
+        h2, h3 {
+            color: blue;
+        }
+        /* 属性选择器 */
+        input[type="text"] {
+            border: 2px solid green;
+        }
+    </style>
+</head>
+<body>
+    <h2>选择器练习</h2>
+    <p class="red big">这是 class 选择器，同时应用 red 和 big</p>
+    <div id="box">id选择器的盒子</div>
+
+    <div class="wrap">
+        <p>后代 <span>span标签</span></p>
+    </div>
+
+    <ul class="list">
+        <li>子元素1</li>
+        <li>子元素2</li>
+    </ul>
+
+    <h3>并集选择器标题</h3>
+    <input type="text" placeholder="文本框，属性选择器">
+</body>
+</html>
