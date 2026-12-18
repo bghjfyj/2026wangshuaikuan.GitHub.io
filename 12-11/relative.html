@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>relative</title>
+    <style>
+        body {
+            padding: 100px;
+        }
+
+        main {
+            width: 800px;
+            height: 800px;
+            border: 3px solid blue;
+            position: absolute;
+            left: 100px;
+            right: 100px;
+            /* top: 100px; */
+            bottom: 100px;
+
+            article {
+                width: 400px;
+                height: 400px;
+                border: 3px solid red;
+                position: relative;
+                left: 100px;
+                top: 100px;
+
+                img {
+                    position: relative;
+                    left: 100px;
+                    top: 100px;
+                }
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <article>
+            <img src="../pic/logo.png" alt="" width="50">
+            相对定位是相对于元素原来的位置控制，当元素发生位置偏移时，原位置留白。相对定位是相对于元素原来的位置控制，当元素发生位置偏移时，原位置留白相对定位是相对于元素原来的位置控制，当元素发生位置偏移时，原位置留白。
+        </article>
+    </main>
+</body>
+
+</html>

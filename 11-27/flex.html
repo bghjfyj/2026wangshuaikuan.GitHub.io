@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        main {
+            width: 600px;
+            height: 700px;
+            border: 1px solid black;
+            margin: 100px auto;
+            display: flex;
+            flex-direction: row;
+            /* flex-wrap: wrap; */
+            /* justify-content: space-evenly; */
+            /* align-items: stretch; */
+            align-content: space-between;
+
+            div {
+                width: 200px;
+                height: 200px;
+                border: 1px solid red;
+                text-align: center;
+                line-height: 200px;
+                font-size: 80px;
+                box-sizing: border-box;
+                flex-grow: 1;
+
+                &:nth-of-type(1) {
+                    flex-grow: 2;
+                    flex-shrink: 0;
+                }
+
+                &:nth-of-type(2) {
+                    flex-grow: 2;
+                    flex-shrink: 2;
+                    /* align-self: flex-end; */
+                }
+
+                &:nth-of-type(3) {
+                    flex-grow: 4;
+                    flex-shrink: 3;
+                }
+
+                &:nth-of-type(4) {
+                    flex-shrink: 1;
+                }
+
+                &:nth-of-type(5) {
+                    flex-shrink: 1;
+                }
+            }
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <main>
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <!-- <div>6</div>
+        <div>7</div>
+        <div>8</div>
+        <div>9</div>
+        <div>10</div> -->
+    </main>
+</body>
+
+</html>

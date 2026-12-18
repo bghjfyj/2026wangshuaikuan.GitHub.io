@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <style>
+    .box {
+      width: 300px;
+      height: 200px;
+      overflow: auto;
+      /* 让盒子内部可以滚动 */
+      border: 1px solid #333;
+
+      /* 默认，可以不写 */
+    }
+
+    .box-inner {
+      height: 400px;
+      background-image: url(../pic/big.jpg);
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <div class="box-inner">向下滚动试试</div>
+  </div>
+</body>
+
+</html>
